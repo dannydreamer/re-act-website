@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>למנחים | RE:ACT</title>
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" href="fonts/heebo-hebrew-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script src="config.js" defer></script>
+<script src="site.js" defer></script>
+</head>
+<body>
+
+<header class="header">
+  <div class="wrap">
+    <a class="logo" href="index.html"><img src="img/react-wordmark.svg" alt="RE:ACT" width="670" height="146"></a>
+    <nav>
+      <a href="index.html">בית</a>
+      <a href="method.html">השיטה</a>
+      <a href="facilitators.html" aria-current="page">למנחים</a>
+      <a href="about.html">אודות</a>
+    </nav>
+    <a class="button" href="#contact">צרו קשר</a>
+  </div>
+</header>
+
+<main>
+  <section class="section">
+    <div class="wrap">
+      <div class="stack">
+        <h1>ספריית תרחישים</h1>
+        <p class="lead">מנחי סימולציה מוזמנים לפנות אלינו לשימוש בתרחישים בתחומי תקשורת שונים: משוב, שיחות קשות (שימוע, פיטורין), מכירות, עבודת צוות וטיפול.</p>
+        <p>כל תרחיש כולל: מטרת למידה, קהל יעד, רקע, דמויות, פתיח, טריגרים, תגובות אפשריות של השחקן, התנהגויות יעד, נקודות עצירה לניתוח, חלופות לתרגול וסימני הצלחה.</p>
+        <p>התרחישים שלנו כתובים כך שניתן להתאים אותם לתרבות הארגונית ללא שינוי של עקרונות השיטה.</p>
+        <p>תרחיש החלומות שלכם חסר בספריית התרחישים שלנו? כתבו לנו ונשמח לעזור!</p>
+      </div>
+      <div class="actions"><a class="button" href="#contact">לפנייה בנושא תרחישים</a></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="stack">
+        <h2>מסלול הכשרת מנחים והסמכה</h2>
+        <p class="lead">בקרוב ייפתח מחזור חדש להכשרת מנחי סימולציה והסמכה בשיטת <bdi dir="ltr">RE:ACT</bdi>.</p>
+        <p>בינתיים מוזמנים להירשם כאן:</p>
+      </div>
+      <form class="form" name="facilitators" method="POST" action="/facilitators.html#sent" data-netlify="true" netlify-honeypot="bot-field">
+        <input type="hidden" name="form-name" value="facilitators">
+        <div hidden><input name="bot-field" tabindex="-1" autocomplete="off"></div>
+        <label>שם <input type="text" name="name" autocomplete="name" required></label>
+        <label>טלפון <input type="tel" name="phone" autocomplete="tel" dir="ltr" required></label>
+        <label>אימייל <input type="email" name="email" autocomplete="email" dir="ltr" required></label>
+        <button class="button" type="submit">להרשמה</button>
+      </form>
+      <p id="sent" tabindex="-1" hidden>תודה</p>
+      <p>ונעדכן אתכם כשיהיו פרטים נוספים.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="contact" id="contact">
+  <div class="wrap">
+    <div class="stack">
+      <h2>צרו קשר</h2>
+      <p class="lead">אשמח להיפגש ולהרחיב אודות יתרונות השיטה לארגונכם.</p>
+    </div>
+    <p class="details">
+      <span>דניאל פראג</span>
+      <span><a data-link="phone"><bdi dir="ltr" data-text="phone"></bdi></a></span>
+      <span dir="ltr"><a data-link="email" data-text="email"></a></span>
+    </p>
+    <div class="actions">
+      <a class="button" data-link="whatsapp"><bdi dir="ltr">WhatsApp</bdi></a>
+      <a class="button" data-link="email"><bdi dir="ltr">Email</bdi></a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
