@@ -112,6 +112,10 @@ td:first-child { font-weight: 600; }
   width: .5rem; height: .5rem; border-radius: 50%; background: var(--teal);
 }
 
+/* About */
+.about { display: grid; gap: 2.5rem; }
+.about img { width: 100%; max-width: 26rem; border-radius: 4px; }
+
 /* Form */
 .form { max-width: 30rem; margin-block: 2.5rem; }
 .form label { display: block; font-weight: 600; }
@@ -144,6 +148,7 @@ td:first-child { font-weight: 600; }
   .principles dd { margin-top: 0; }
   .stage { display: grid; grid-template-columns: 20rem 1fr; gap: 3rem; align-items: start; }
   .stage .stack { margin-top: .3rem; }
+  .about { grid-template-columns: minmax(0, 26rem) 1fr; gap: clamp(2.5rem, 6vw, 5rem); align-items: center; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
